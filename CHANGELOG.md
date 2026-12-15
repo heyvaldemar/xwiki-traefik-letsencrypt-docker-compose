@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Changed
+
+- **`xwiki:18.9.0-postgres-tomcat` moved to `xwiki:18.10.0-postgres-tomcat`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
 
 ## [1.9.33] - 2026-12-11
 
